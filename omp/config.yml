@@ -8,7 +8,7 @@ update:
   auto: true
 setupVersion: 3
 modelRoles:
-  default: anthropic/claude-opus-5-5:medium
+  default: github-copilot/gpt-6-luna:medium
 statusLine:
   preset: full
 tui:
@@ -21,3 +21,4 @@ retry:
   fallbackChains:
     default:
       - github-copilot/gpt-6.1-sol
+extendedContext: true
